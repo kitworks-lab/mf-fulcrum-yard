@@ -1,0 +1,35 @@
+{
+  "title": "Fulcrum Yard deterministic captures",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "quality": 86,
+  "seed": 1,
+  "shots": [
+    {
+      "name": "1-cover-motion.jpg",
+      "url": "?shot=cover&seed=1",
+      "format": "jpeg",
+      "bytes": 117954
+    },
+    {
+      "name": "2-build-precision.jpg",
+      "url": "?shot=build&seed=1",
+      "format": "jpeg",
+      "bytes": 127564
+    },
+    {
+      "name": "3-collapse-midair.jpg",
+      "url": "?shot=collapse&seed=1",
+      "format": "jpeg",
+      "bytes": 100599
+    },
+    {
+      "name": "4-result-cleared.jpg",
+      "url": "?shot=result&seed=1",
+      "format": "jpeg",
+      "bytes": 109423
+    }
+  ]
+}
